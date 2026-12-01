@@ -1,5 +1,5 @@
 # virtual-assistant-data-portfolio
-My practical data assistant, data entry and administrative work samples.
+My practical virtual assistant, data entry and administrative work samples.
 
 ## About Me
 
